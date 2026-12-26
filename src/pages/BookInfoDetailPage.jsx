@@ -304,7 +304,7 @@ export default function BookInfoDetailPage() {
                     <Book className="w-4 h-4 text-amber-600" />
                     あらすじ
                   </div>
-                  <div className="text-zinc-700 whitespace-pre-wrap leading-relaxed text-sm">
+                  <div className="w-full max-w-full text-zinc-700 whitespace-pre-wrap break-words [overflow-wrap:anywhere] leading-relaxed text-sm">
                     {(() => {
                       const summaryText =
                         book.summary || book.description || "";
@@ -343,7 +343,7 @@ export default function BookInfoDetailPage() {
                     <Edit className="w-4 h-4 text-amber-600" />
                     あなたのレビュー・メモ
                   </div>
-                  <div className="text-zinc-700 whitespace-pre-wrap leading-relaxed text-sm">
+                  <div className="w-full max-w-full text-zinc-700 whitespace-pre-wrap break-words [overflow-wrap:anywhere] leading-relaxed text-sm">
                     {(() => {
                       const reviewText = book.review || "";
                       const limit = 150;
